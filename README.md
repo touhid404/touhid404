@@ -37,7 +37,7 @@ I am currently a 4th-year CSE student. I focus on backend architecture, system d
 
 ## Research
 
-- **Solving the Lorenz ODE System Using Optimal ANN Architectures** — *undergraduate thesis, in progress (FYDP-I defended, supervisor Dr. Muhammad Nomani Kabir).*
+- **Solving the Lorenz ODE System Using Optimal ANN Architectures** — *undergraduate thesis, in progress (FYDP-II defended).*
 - **Evaluating the Impact of Variable Name Obfuscation on LLM Self-Healing Software** — *a study evaluating whether interactive error feedback in self-healing loops enables LLMs to recover from variable name obfuscation.*
 
 ---
